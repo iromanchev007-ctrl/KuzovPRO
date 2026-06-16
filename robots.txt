@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuzovpro58.ru/sitemap.xml
